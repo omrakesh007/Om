@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soft Skill Zone - Next Level</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {margin:0;font-family:'Poppins', sans-serif; background:#f5f5f5; color:#333;}
+    header {background:#1f2937; color:white; padding:20px 0; text-align:center;}
+    header h1 {margin:0; font-size:2.5em;}
+    nav {display:flex; justify-content:center; background:#374151; padding:10px 0;}
+    nav a {color:white; margin:0 15px; text-decoration:none; font-weight:500; transition:0.3s;}
+    nav a:hover {color:#facc15;}
+    section {padding:60px 20px; max-width:1200px; margin:0 auto;}
+    .hero {background:#fbbf24; color:#1f2937; text-align:center; padding:100px 20px; border-radius:15px; margin-bottom:40px;}
+    .hero h2 {font-size:3em; margin-bottom:20px;}
+    .courses {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px;}
+    .course-card {background:white; border-radius:15px; padding:20px; box-shadow:0 10px 20px rgba(0,0,0,0.1); transition:0.3s;}
+    .course-card:hover {transform:translateY(-10px);}
+    .course-card img {width:100%; border-radius:10px; margin-bottom:15px;}
+    .course-card h3 {margin:0 0 10px; color:#1f2937;}
+    .course-card p {margin:0; color:#555;}
+    footer {background:#1f2937; color:white; text-align:center; padding:30px 20px; margin-top:40px;}
+    .btn {background:#fbbf24; color:#1f2937; padding:10px 20px; border:none; border-radius:8px; cursor:pointer; font-weight:600; transition:0.3s;}
+    .btn:hover {background:#f59e0b;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Soft Skill Zone</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#teachers">Teachers</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Learn, Code, Excel!</h2>
+    <p>Join our top institute to master programming, computer skills, and professional soft skills.</p>
+    <button class="btn" onclick="alert('Enrollment Form Coming Soon!')">Enroll Now</button>
+  </section>
+
+  <section id="about">
+    <h2>About Soft Skill Zone</h2>
+    <p>We provide comprehensive computer education including C++, Python, DCA, Web Development, and Soft Skills. Our institute focuses on practical training, industry exposure, and placement support.</p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Courses</h2>
+    <div class="courses">
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x200.png?text=C%2B%2B" alt="C++">
+        <h3>C++ Programming</h3>
+        <p>Learn object-oriented programming and problem-solving with C++.</p>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x200.png?text=Python" alt="Python">
+        <h3>Python Programming</h3>
+        <p>Master Python for web development, automation, and data analysis.</p>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x200.png?text=DCA" alt="DCA">
+        <h3>DCA</h3>
+        <p>Basic computer applications including MS Office, Internet, and typing skills.</p>
+      </div>
+      <div class="course-card">
+        <img src="https://via.placeholder.com/300x200.png?text=Web+Development" alt="Web Dev">
+        <h3>Web Development</h3>
+        <p>Learn HTML, CSS, JavaScript, and build professional websites from scratch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="teachers">
+    <h2>Meet Our Teachers</h2>
+    <p>Experienced and industry-trained instructors guiding you through every course.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Snapshots from our classes, workshops, and student activities.</p>
+  </section>
+
+  <section id="reviews">
+    <h2>Student Reviews</h2>
+    <p>Hear from our successful students who have achieved their career goals.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@softskillzone.com | Phone: +91 12345 67890</p>
+  </section>
+
+  <section id="portal">
+    <h2>Student Login Portal</h2>
+    <div class="courses">
+      <div class="course-card">
+        <h3>Student Login</h3>
+        <input type="text" id="username" placeholder="Enter Username" style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+        <input type="password" id="password" placeholder="Enter Password" style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+        <button class="btn" onclick="login()">Login</button>
+        <p id="loginMsg" style="margin-top:15px;font-weight:600;"></p>
+      </div>
+
+      <div class="course-card">
+        <h3>Admin Panel</h3>
+        <p>Manage students, attendance, courses and institute activities.</p>
+        <ul style="margin-top:15px;line-height:2;">
+          <li>✔ Student Management</li>
+          <li>✔ Fee Records</li>
+          <li>✔ Attendance Tracking</li>
+          <li>✔ Online Classes</li>
+          <li>✔ Course Certificates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <h2>Institute Achievements</h2>
+    <div class="courses">
+      <div class="course-card">
+        <h3>5000+</h3>
+        <p>Students Trained</p>
+      </div>
+
+      <div class="course-card">
+        <h3>120+</h3>
+        <p>Professional Courses</p>
+      </div>
+
+      <div class="course-card">
+        <h3>98%</h3>
+        <p>Student Satisfaction</p>
+      </div>
+
+      <div class="course-card">
+        <h3>50+</h3>
+        <p>Expert Teachers</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="admission">
+    <h2>Online Admission Form</h2>
+    <div class="course-card" style="max-width:700px;margin:auto;">
+      <input type="text" placeholder="Full Name" style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+      <input type="email" placeholder="Email Address" style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+      <input type="text" placeholder="Mobile Number" style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+      <select style="width:100%;padding:12px;margin:10px 0;border-radius:8px;border:1px solid #ccc;">
+        <option>Select Course</option>
+        <option>Python Programming</option>
+        <option>C++ Programming</option>
+        <option>DCA</option>
+        <option>Web Development</option>
+      </select>
+      <button class="btn">Submit Admission</button>
+    </div>
+  </section>
+
+  <script>
+    function login(){
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+      const msg = document.getElementById('loginMsg');
+
+      if(user === 'admin' && pass === '1234'){
+        msg.style.color = 'green';
+        msg.innerHTML = 'Login Successful! Welcome to Soft Skill Zone Dashboard';
+      } else {
+        msg.style.color = 'red';
+        msg.innerHTML = 'Invalid Username or Password';
+      }
+    }
+  </script>
+
+  <footer>
+    <p>&copy; 2026 Soft Skill Zone. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
